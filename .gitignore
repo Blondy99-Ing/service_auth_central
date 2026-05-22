@@ -1,0 +1,36 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Django ---
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# --- Dossiers de Médias et Statiques (Générés) ---
+# Ignorez le dossier où les fichiers statiques sont collectés (collectstatic)
+staticfiles/
+# Ignorez les uploads des utilisateurs (gardez le dossier mais pas le contenu)
+media/
+
+# --- Environnements Virtuels ---
+# Noms communs pour les dossiers d'environnement virtuel
+env/
+venv/
+.env/
+.venv/
+
+# --- Variables d'Environnement & Sécurité (CRITIQUE) ---
+.env
+
+
+# --- IDE & Editeurs ---
+.idea/
+.vscode/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
