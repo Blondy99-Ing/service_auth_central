@@ -34,3 +34,6 @@ venv/
 # --- OS ---
 .DS_Store
 Thumbs.db
+# Never commit cryptographic key material
+config/keys/*.pem
+config/keys/*.key
